@@ -1,4 +1,28 @@
-baseURL: https://example.org/
-locale: en-us
-title: My New Hugo Project
-theme: minimal
+baseURL: https://aitools-de.pages.dev/
+locale: de
+title: "KI-Tools Bewertungen"
+theme: PaperMod
+
+params:
+  description: "Ehrliche Bewertungen der besten KI-Tools für Creator und Unternehmen"
+  author: AI Tools Reviews
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  defaultTheme: auto
+
+menu:
+  main:
+    - name: Reviews
+      url: /posts/
+      weight: 1
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
